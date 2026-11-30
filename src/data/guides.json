@@ -1671,6 +1671,24 @@
           ]
         },
         {
+          "name": "Thingamajeb",
+          "slug": "event-familiars-thingamajeb",
+          "inFestiviflux": false,
+          "roles": ["Tank"],
+          "revealed_by": "WRLD_EATR",
+          "attachments": [
+            {
+              "filename": "fusion-event-thingamajeb.png",
+              "attachmenttype": "image",
+              "contenttype": "image/png"
+            },
+            {
+              "attachmenttype": "link",
+              "link": "https://www.youtube.com/watch?v=Q-nwXuz4xQk"
+            }
+          ]
+        },
+        {
           "name": "Vedeuche",
           "slug": "event-familiars-vedeuche",
           "inFestiviflux": true,
