@@ -101,7 +101,7 @@ export default function About() {
         ponymarc, PrimeDyze, Pristine, RoastyChicken, Rome, ShawnBond, Sizz,
         skye666, Smolder, Sora, Special_Delivery, Talisman, Tarnym, Techno,
         Toad, Tolton, TooT, TrippyAfro, TwoTone, UnseenAxes, VesaN,
-        Vicious, Winter, WRLD_EATR, Youreprettycute, ZENICKS, and ZombieSlayer13
+        Vicious, Winter, WRLD_EATR, Youreprettycute, Zed, ZENICKS, and ZombieSlayer13
       </p>
       <p>
         <strong>Idea for Original Guides Discord Bot:</strong> Trogburn

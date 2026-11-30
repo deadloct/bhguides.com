@@ -2047,6 +2047,17 @@
           ]
         },
         {
+          "name": "AlbacorePrism's Build Planner and Familiar Field Guide",
+          "slug": "calculators-build-planner",
+          "authors": ["AlbacorePrism"],
+          "attachments": [
+            {
+              "attachmenttype": "link",
+              "link": "https://bit-heroes-build-planner.vercel.app/"
+            }
+          ]
+        },
+        {
           "name": "Ancient Uptier Calculator",
           "slug": "calculators-ancient-uptier-calculator",
           "authors": ["Deiru"],
@@ -2054,17 +2065,6 @@
             {
               "attachmenttype": "link",
               "link": "https://dacguide.netlify.app"
-            }
-          ]
-        },
-        {
-          "name": "AlbacorePrism's Build Planner",
-          "slug": "calculators-build-planner",
-          "authors": ["AlbacorePrism"],
-          "attachments": [
-            {
-              "attachmenttype": "link",
-              "link": "https://ba4-ai.vercel.app"
             }
           ]
         },
@@ -3765,6 +3765,20 @@
             }
           ],
           "inTier": false
+        },
+        {
+          "name": "Zed's In-Tier Solo Clover Video",
+          "slug": "t17d4-zeds-in-tier-solo-clover-video",
+          "authors": ["Zed"],
+          "builds": ["Ancient Neuralizer"],
+          "fams": [],
+          "attachments": [
+            {
+              "attachmenttype": "link",
+              "link": "https://www.youtube.com/watch?v=ehqxko9U6o4"
+            }
+          ],
+          "inTier": true
         },
         {
           "name": "ZENICKS's Pic Guide",
