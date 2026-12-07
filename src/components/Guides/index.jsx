@@ -31,7 +31,7 @@ import WorkspacePremiumIcon from '@mui/icons-material/WorkspacePremium'
 import CancelIcon from '@mui/icons-material/Cancel'
 
 export default function Guides() {
-  const search = useMemo(() => new Search(guidesData), [])
+  const search = useMemo(() => new Search(guidesData, guideIndexData), [])
 
   const [searchTerm, setSearchTerm] = useState('')
   const [searchResults, setSearchResults] = useState(null)
@@ -419,12 +419,14 @@ export default function Guides() {
     )
   }
 
-  function renderGuidesForCategory(catID, cat, i, hasParent) {
-    const header = hasParent ? (
-      <h3 id={`${catID}`}>{cat.webname}</h3>
-    ) : (
-      <h2 id={`${catID}`}>{cat.webname}</h2>
-    )
+  function renderCategoryHeading(depth, id, title) {
+    if (depth === 0) return <h2 id={id}>{title}</h2>
+    if (depth === 1) return <h3 id={id}>{title}</h3>
+    return <h4 id={id}>{title}</h4>
+  }
+
+  function renderGuidesForCategory(catID, cat, i, depth = 0) {
+    const header = renderCategoryHeading(depth, `${catID}`, cat.webname)
 
     let results
     if (cat.guides.length > 0) {
@@ -482,7 +484,7 @@ export default function Guides() {
         indexEntry.id,
         guidesData[indexEntry.id],
         i,
-        depth > 0
+        depth
       )
     }
 
@@ -491,7 +493,7 @@ export default function Guides() {
         key={`${indexEntry.id}-${i}`}
         className={styles['category-branch-group']}
       >
-        <h2 id={`${indexEntry.id}`}>{indexEntry.name}</h2>
+        {renderCategoryHeading(depth, `${indexEntry.id}`, indexEntry.name)}
         <ul>
           {indexEntry.children.map((child, i) => {
             return renderCategoriesForIndex(child, i, depth + 1)
@@ -501,47 +503,47 @@ export default function Guides() {
     )
   }
 
-  function renderTableOfContents() {
-    const items = guideIndexData.map((item, i) => {
+  function renderTocItems(entries, depth = 0) {
+    return entries.map((item, i) => {
       const anchor = item.id
       const name = item.name || guidesData[anchor].webname
-      let children
-      if (item.children && item.children.length > 0) {
-        children = item.children.map((child, i) => {
-          const anchor = child.id
-          const name = child.name || guidesData[anchor].webname
-          return (
-            <li className={styles['toc-child']} key={`toc-${i}`}>
-              <a href={`#${anchor}`}>{name}</a>
-            </li>
-          )
-        })
+      const hasChildren = item.children && item.children.length > 0
+
+      let levelClass
+      if (depth === 1) {
+        levelClass = hasChildren
+          ? `${styles['toc-child']} ${styles['toc-subbranch']}`
+          : styles['toc-child']
+      } else if (depth >= 2) {
+        levelClass = styles['toc-grandchild']
       }
 
       return (
-        <li key={`toc-${i}`}>
+        <li className={levelClass} key={`toc-${depth}-${anchor}-${i}`}>
           <a href={`#${anchor}`}>{name}</a>
-          {children !== undefined && <ul>{children}</ul>}
+          {hasChildren && <ul>{renderTocItems(item.children, depth + 1)}</ul>}
         </li>
       )
     })
+  }
 
+  function renderTableOfContents() {
     return (
       <div key="toc" className={styles['table-of-contents']}>
         <h2>Table of Contents</h2>
-        <ol>{items}</ol>
+        <ol>{renderTocItems(guideIndexData)}</ol>
       </div>
     )
   }
 
   function render() {
     if (searchResults !== null) {
-      return renderGuidesForCategory('search-results', searchResults, 0, false)
+      return renderGuidesForCategory('search-results', searchResults, 0, 0)
     }
 
     return (
       <>
-        {renderTableOfContents(guideIndexData)}
+        {renderTableOfContents()}
         {...guideIndexData.map((indexEntry, i) =>
           renderCategoriesForIndex(indexEntry, i)
         )}

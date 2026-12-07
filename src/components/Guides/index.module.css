@@ -26,7 +26,16 @@
 .wrapper h3 {
   text-align: center;
   text-transform: capitalize;
+  font-size: 1.6rem;
   margin-top: 2rem;
+  margin-bottom: 0rem;
+}
+
+.wrapper h4 {
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 1.15rem;
+  margin-top: 1.75rem;
   margin-bottom: 0rem;
 }
 
@@ -145,20 +154,47 @@
   margin-bottom: 0.3rem;
 }
 
-.table-of-contents .toc-child {
+.table-of-contents .toc-child,
+.table-of-contents .toc-grandchild {
   margin-bottom: 0;
 }
 
 .table-of-contents a {
   display: inline-block;
   text-transform: capitalize;
+  letter-spacing: 0.04em;
   font-size: 1.2rem;
-  padding: 0.5rem 0;
+  font-weight: 600;
+  padding: 0.6rem 0 0.35rem;
 }
 
-.table-of-contents .toc-child a {
-  font-size: 0.8rem;
+.table-of-contents .toc-child > a {
+  letter-spacing: normal;
+  font-size: 0.92rem;
+  font-weight: normal;
   padding: 0.2rem 0;
+}
+
+.table-of-contents .toc-subbranch > a {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.45rem 0 0.2rem;
+}
+
+.table-of-contents .toc-subbranch > ul {
+  margin-bottom: 0.55rem;
+}
+
+.table-of-contents .toc-subbranch:last-child > ul {
+  margin-bottom: 0;
+}
+
+.table-of-contents .toc-grandchild > a {
+  text-transform: capitalize;
+  letter-spacing: normal;
+  font-size: 0.8rem;
+  font-weight: normal;
+  padding: 0.15rem 0;
 }
 
 .searchResults h2 {

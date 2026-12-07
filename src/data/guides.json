@@ -22,50 +22,95 @@
       "id": "content-creators"
     },
     {
-      "id": "d4s-ancients",
-      "name": "D4s and Ancients",
+      "id": "dungeons",
+      "name": "Dungeons",
       "children": [
         {
-          "id": "ancients-general"
+          "id": "advanced-dungeons",
+          "name": "Advanced Dungeons",
+          "children": [
+            {
+              "id": "t17d2"
+            }
+          ]
         },
         {
-          "id": "t08d4"
+          "id": "d4s-ancients",
+          "name": "D4s and Ancients",
+          "children": [
+            {
+              "id": "ancients-general"
+            },
+            {
+              "id": "t08d4"
+            },
+            {
+              "id": "t09d4"
+            },
+            {
+              "id": "t10d4"
+            },
+            {
+              "id": "t11d4"
+            },
+            {
+              "id": "t12d4"
+            },
+            {
+              "id": "t14d4"
+            },
+            {
+              "id": "t15d4"
+            },
+            {
+              "id": "t16d4"
+            },
+            {
+              "id": "t17d4"
+            },
+            {
+              "id": "t18d4"
+            },
+            {
+              "id": "t19d4"
+            },
+            {
+              "id": "t20d4"
+            },
+            {
+              "id": "t21d4"
+            }
+          ]
         },
         {
-          "id": "t09d4"
-        },
-        {
-          "id": "t10d4"
-        },
-        {
-          "id": "t11d4"
-        },
-        {
-          "id": "t12d4"
-        },
-        {
-          "id": "t14d4"
-        },
-        {
-          "id": "t15d4"
-        },
-        {
-          "id": "t16d4"
-        },
-        {
-          "id": "t17d4"
-        },
-        {
-          "id": "t18d4"
-        },
-        {
-          "id": "t19d4"
-        },
-        {
-          "id": "t20d4"
-        },
-        {
-          "id": "t21d4"
+          "id": "flags",
+          "name": "Flags",
+          "children": [
+            {
+              "id": "flags-general"
+            },
+            {
+              "id": "z7f5"
+            },
+            {
+              "id": "z7f8"
+            },
+            {
+              "id": "z8f8"
+            },
+            {
+              "id": "z12f9"
+            },
+            {
+              "id": "z15f8"
+            },
+            {
+              "id": "z18f8"
+            },
+            {
+              "id": "z19f8"
+            }
+          ]
         }
       ]
     },
@@ -90,36 +135,6 @@
         },
         {
           "id": "schematics-other"
-        }
-      ]
-    },
-    {
-      "id": "flags",
-      "name": "Flags",
-      "children": [
-        {
-          "id": "flags-general"
-        },
-        {
-          "id": "z7f5"
-        },
-        {
-          "id": "z7f8"
-        },
-        {
-          "id": "z8f8"
-        },
-        {
-          "id": "z12f9"
-        },
-        {
-          "id": "z15f8"
-        },
-        {
-          "id": "z18f8"
-        },
-        {
-          "id": "z19f8"
         }
       ]
     },
@@ -3349,6 +3364,26 @@
             }
           ],
           "inTier": false
+        }
+      ]
+    },
+    "t17d2": {
+      "webname": "T17D2 / Z16D2 (Trombolini)",
+      "description": "Community t17d2 Trombolini strategies",
+      "guides": [
+        {
+          "name": "Zed's Solo In-Tier Trombolini Video",
+          "slug": "t17d2-zeds-solo-in-tier-trombolini-video",
+          "authors": ["Zed"],
+          "builds": ["Ancient Neuralizer"],
+          "fams": [],
+          "attachments": [
+            {
+              "attachmenttype": "link",
+              "link": "https://youtu.be/ojjUWJ0R28w?si=Gn6YSEufXFZO3X4D"
+            }
+          ],
+          "inTier": true
         }
       ]
     },

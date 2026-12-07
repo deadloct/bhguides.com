@@ -1,16 +1,36 @@
 const MIN_TOKEN_LENGTH = 1
 
 export default class Search {
-  constructor(categories) {
+  constructor(categories, indexTree = []) {
     this.index = {}
     this.guides = []
 
-    this.buildIndex({ ...categories })
+    const ancestorMap = this.buildAncestorMap(indexTree)
+    this.buildIndex({ ...categories }, ancestorMap)
   }
 
-  buildIndex(categories) {
+  buildAncestorMap(entries, ancestors = [], map = {}) {
+    for (const entry of entries) {
+      if (entry.children && entry.children.length > 0) {
+        const nextAncestors = [...ancestors, entry.id, entry.name || ''].filter(
+          Boolean
+        )
+        this.buildAncestorMap(entry.children, nextAncestors, map)
+      } else {
+        if (!map[entry.id]) {
+          map[entry.id] = []
+        }
+        map[entry.id].push(...ancestors)
+      }
+    }
+
+    return map
+  }
+
+  buildIndex(categories, ancestorMap = {}) {
     for (const catname in categories) {
       const cat = categories[catname]
+      const ancestorTerms = (ancestorMap[catname] || []).join(' ')
       for (const guide of categories[catname].guides) {
         let guideIndex = this.guides.length
         this.guides.push({
@@ -40,7 +60,11 @@ export default class Search {
             ' ',
             catname,
             ' ',
-            cat.description,
+            cat.webname || '',
+            ' ',
+            cat.description || '',
+            ' ',
+            ancestorTerms,
             ' ',
             inTierPhrases,
             ' ',
@@ -81,7 +105,7 @@ export default class Search {
     query = query.replace(/[^a-zA-Z0-9\s]/g, ' ').toLowerCase()
     const queries = query.trim().split(/\s+/)
     const results = []
-    let indices = new Set()
+    let indices = null
 
     for (let i = 0; i < queries.length; i++) {
       if (queries[i].length < MIN_TOKEN_LENGTH) {
@@ -94,16 +118,19 @@ export default class Search {
         break
       }
 
-      if (indices.size === 0) {
+      if (indices === null) {
         indices = new Set(matches)
         continue
       }
 
       // Intersection of new and old
       indices = new Set(matches.filter((v) => indices.has(v)))
+      if (indices.size === 0) {
+        break
+      }
     }
 
-    for (const idx of indices) {
+    for (const idx of indices || []) {
       results.push(this.guides[idx])
     }
 
