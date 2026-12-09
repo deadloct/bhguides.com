@@ -31,6 +31,12 @@
           "children": [
             {
               "id": "t17d2"
+            },
+            {
+              "id": "t19d1"
+            },
+            {
+              "id": "t19d2"
             }
           ]
         },
@@ -4010,6 +4016,46 @@
               "filename": "d4-t18-toad.png",
               "attachmenttype": "image",
               "contenttype": "image/png"
+            }
+          ],
+          "inTier": false
+        }
+      ]
+    },
+    "t19d1": {
+      "webname": "T19D1 / Z18D1 (Robosawa)",
+      "description": "Community t19d1 Robosawa strategies",
+      "guides": [
+        {
+          "name": "BillyIdol's Robosawa Guide",
+          "slug": "t19d1-billyidols-robosawa-guide",
+          "authors": ["BillyIdol"],
+          "builds": ["Protoplague", "Speed Bait"],
+          "fams": ["Teithyus", "XL-Tarbis 1610B"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-billyidol-robosawa.md",
+              "attachmenttype": "markdown"
+            }
+          ],
+          "inTier": false
+        }
+      ]
+    },
+    "t19d2": {
+      "webname": "T19D2 / Z18D2 (Dr Ediblegh)",
+      "description": "Community t19d2 Dr Ediblegh strategies",
+      "guides": [
+        {
+          "name": "BillyIdol's Dr Ediblegh Guide",
+          "slug": "t19d2-billyidols-dr-ediblegh-guide",
+          "authors": ["BillyIdol"],
+          "builds": ["Protoplague", "Speed Bait"],
+          "fams": ["Lerky", "Teithyus"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d2-billyidol-drediblegh.md",
+              "attachmenttype": "markdown"
             }
           ],
           "inTier": false
