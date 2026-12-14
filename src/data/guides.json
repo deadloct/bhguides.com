@@ -33,6 +33,9 @@
               "id": "t17d2"
             },
             {
+              "id": "t17d3"
+            },
+            {
               "id": "t19d1"
             },
             {
@@ -3378,6 +3381,25 @@
       "description": "Community t17d2 Trombolini strategies",
       "guides": [
         {
+          "name": "BillyIdol's Trombolini Guide",
+          "slug": "t17d2-billyidols-trombolini-guide",
+          "authors": ["BillyIdol"],
+          "builds": ["Poly with Splitter, Vampirism, and Barrier"],
+          "fams": ["Kimusaba", "Teithyus"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z16d2-z16d3-billyidol.html",
+              "attachmenttype": "html"
+            },
+            {
+              "filename": "adv-dungeons-z16d2-z16d3-billyidol-build.jpg",
+              "attachmenttype": "image",
+              "contenttype": "image/jpeg"
+            }
+          ],
+          "inTier": false
+        },
+        {
           "name": "Zed's Solo In-Tier Trombolini Video",
           "slug": "t17d2-zeds-solo-in-tier-trombolini-video",
           "authors": ["Zed"],
@@ -3390,6 +3412,31 @@
             }
           ],
           "inTier": true
+        }
+      ]
+    },
+    "t17d3": {
+      "webname": "T17D3 / Z16D3 (Pomp Drillo)",
+      "description": "Community t17d3 Pomp Drillo strategies",
+      "guides": [
+        {
+          "name": "BillyIdol's Pomp Drillo Guide",
+          "slug": "t17d3-billyidols-pomp-drillo-guide",
+          "authors": ["BillyIdol"],
+          "builds": ["Poly with Splitter, Vampirism, and Barrier"],
+          "fams": ["Kimusaba", "Teithyus"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z16d2-z16d3-billyidol.html",
+              "attachmenttype": "html"
+            },
+            {
+              "filename": "adv-dungeons-z16d2-z16d3-billyidol-build.jpg",
+              "attachmenttype": "image",
+              "contenttype": "image/jpeg"
+            }
+          ],
+          "inTier": false
         }
       ]
     },
