@@ -3066,7 +3066,7 @@
     },
     "t10d4": {
       "webname": "T10D4 / Z09D4 (Poly)",
-      "description": "Community t10d4 Polychromatic Blaster strategies",
+      "description": "Community Grimlyn (t10d4) Polychromatic Blaster strategies",
       "guides": [
         {
           "name": "Bat's Broke In-Tier Poly Clear",
@@ -3092,6 +3092,20 @@
             {
               "attachmenttype": "link",
               "link": "https://docs.google.com/spreadsheets/d/1jpIghTeSnI-SMM3185gxfSEF7VuZKF4A5V45l2XuixE/edit?gid=894387049#gid=894387049"
+            }
+          ],
+          "inTier": true
+        },
+        {
+          "name": "Jaybird69 / PaPBurd's In-Tier Poly Guide",
+          "slug": "t10d4-jaybird69-papburds-in-tier-poly-guide",
+          "authors": ["JayBird69"],
+          "builds": ["Apocalypse"],
+          "fams": ["Bootnir", "GlarzDos", "Infernampz"],
+          "attachments": [
+            {
+              "attachmenttype": "link",
+              "link": "https://www.youtube.com/watch?v=EsKQEt_NZOo&lc=UgycutN1oEvBQkoG_kB4AaABAg"
             }
           ],
           "inTier": true

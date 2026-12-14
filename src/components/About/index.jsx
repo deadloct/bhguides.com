@@ -93,7 +93,7 @@ export default function About() {
         Crow, CyberMuffin, DarkHand6, Dispel1, Dracaris, Dude_WTF, EdwardGenius,
         Ee, Eliealsamaan85, Ember, Envious, Equilibrandt, FergusFerret, fohpo,
         Fr3sTy7, Fyra, Gagf, Gavx, Goku, Goolmuddy, Gylgymesh, Hæl (aka Hael on
-        this page), Huen11, IanBob2, iiTicTac, Infermis, ItsMBSCastillo,
+        this page), Huen11, IanBob2, iiTicTac, Infermis, ItsMBSCastillo, JayBird69,
         JDizzle, JDtheGreat, Jermoshua, JoeBu, Joemama, John_Hatten2, josiah_4,
         kruste, Kuz55, Lord_Adman, Lqd, Maddbz, ManBearPig, Maturo, MaxBrand99,
         McSploosh, Melody (Choco), Mentle88, MrRager, Mochi, Neflarian,
