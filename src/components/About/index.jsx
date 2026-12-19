@@ -87,7 +87,7 @@ export default function About() {
       <h2>Credits</h2>
       <p>
         <strong>Guide Authors:</strong> 3riko, 5Rupees, a_poor_ninja, A3J,
-        Adhesive81, AlbacorePrism, Alysias, Antomanz, ATacoTitan, Ballbreaker,
+        Adhesive81, AlbacorePrism, Alysias, Antomanz, AOMINE, ATacoTitan, Ballbreaker,
         Barlooow1987, Bat, BillyIdol, Bisamratte, Bitverse_Andy, Blanquiito,
         Blasphemy, Captain_Crunchie, CG38, ChubbyDaemon, Chuck, Colb, Commander,
         Crow, CyberMuffin, DarkHand6, Dispel1, Dracaris, Dude_WTF, EdwardGenius,

@@ -40,6 +40,15 @@
             },
             {
               "id": "t19d2"
+            },
+            {
+              "id": "t19d3"
+            },
+            {
+              "id": "t20d1"
+            },
+            {
+              "id": "t20d2"
             }
           ]
         },
@@ -4100,6 +4109,36 @@
             }
           ],
           "inTier": false
+        },
+        {
+          "name": "CG38's In-Tier Robosawa Guide (Kzulum)",
+          "slug": "t19d1-cg38s-in-tier-robosawa-guide-kzulum",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Kzulum"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-kzulum.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
+        },
+        {
+          "name": "CG38's In-Tier Robosawa Guide (Lerky)",
+          "slug": "t19d1-cg38s-in-tier-robosawa-guide-lerky",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Lerky"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-lerky.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
         }
       ]
     },
@@ -4120,6 +4159,72 @@
             }
           ],
           "inTier": false
+        },
+        {
+          "name": "CG38's In-Tier Dr Ediblegh Guide (Kzulum)",
+          "slug": "t19d2-cg38s-in-tier-dr-ediblegh-guide-kzulum",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Kzulum"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-kzulum.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
+        },
+        {
+          "name": "CG38's In-Tier Dr Ediblegh Guide (Lerky)",
+          "slug": "t19d2-cg38s-in-tier-dr-ediblegh-guide-lerky",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Lerky"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-lerky.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
+        }
+      ]
+    },
+    "t19d3": {
+      "webname": "T19D3 / Z18D3 (Washibot)",
+      "description": "Community t19d3 Washibot strategies",
+      "guides": [
+        {
+          "name": "CG38's In-Tier Washibot Guide (Kzulum)",
+          "slug": "t19d3-cg38s-in-tier-washibot-guide-kzulum",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Kzulum"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-kzulum.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
+        },
+        {
+          "name": "CG38's In-Tier Washibot Guide (Lerky)",
+          "slug": "t19d3-cg38s-in-tier-washibot-guide-lerky",
+          "authors": ["CG38"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kimusaba", "Lerky"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z18d1-z18d2-z18d3-cg38-lerky.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": true
         }
       ]
     },
@@ -4624,6 +4729,48 @@
               "filename": "d4-t19-vicious-team.png",
               "attachmenttype": "image",
               "contenttype": "image/png"
+            }
+          ],
+          "inTier": false
+        }
+      ]
+    },
+    "t20d1": {
+      "webname": "T20D1 / Z19D1 (Tomor)",
+      "description": "Community t20d1 Tomor strategies",
+      "guides": [
+        {
+          "name": "AOMINE's Tomor PDF Guide",
+          "slug": "t20d1-aomines-tomor-pdf-guide",
+          "authors": ["AOMINE"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kzulum", "Patcharrior"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z19d1-z19d2-aomine.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": false
+        }
+      ]
+    },
+    "t20d2": {
+      "webname": "T20D2 / Z19D2 (Espanior)",
+      "description": "Community t20d2 Espanior strategies",
+      "guides": [
+        {
+          "name": "AOMINE's Espanior PDF Guide",
+          "slug": "t20d2-aomines-espanior-pdf-guide",
+          "authors": ["AOMINE"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Kzulum", "Patcharrior"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z19d1-z19d2-aomine.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
             }
           ],
           "inTier": false
