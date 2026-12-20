@@ -217,8 +217,10 @@
           "authors": ["Gylgymesh"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1S2YwK79tIQMg5FVEMjTD42iAQqRo4ik9V9P2W_VPjyI/"
+              "filename": "ancients-d4-gylgymesh.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/spreadsheets/d/1S2YwK79tIQMg5FVEMjTD42iAQqRo4ik9V9P2W_VPjyI/"
             }
           ]
         },
@@ -868,13 +870,14 @@
           ]
         },
         {
-          "name": "Chuck's Tier 20 Fusion Guide Google Doc",
+          "name": "Chuck's Tier 20 Fusion PDF Guide",
           "slug": "schematics-other-chucks-tier-20-fusion-guide-google-doc",
           "authors": ["Chuck"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1whRaLT_fSoY_Ph8BCHsYwEwjuJuFX6w69Cx3dJdbR8k/edit?gid=768638951#gid=768638951",
+              "filename": "fusions-t20-chuck.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1WvSyVlfUnWQF5eTwUd16g1D2fp4UORoOvBK0WvoeW-4/edit?gid=768638951#gid=768638951"
             }
           ]
@@ -1817,8 +1820,10 @@
           "authors": ["Alysias"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1I0CyvxX-3rNLj8aOi6DbsR3LE5SsMnAs/mobilebasic"
+              "filename": "flags-general-alysias.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1I0CyvxX-3rNLj8aOi6DbsR3LE5SsMnAs/mobilebasic"
             }
           ]
         },
@@ -2332,13 +2337,15 @@
           ]
         },
         {
-          "name": "Jermoshua: Jerm's Guide to Bit Heroes Google Doc",
+          "name": "Jermoshua: Jerm's Guide to Bit Heroes PDF Guide",
           "slug": "beginner-jermoshua-jerms-guide-to-bit-heroes-google-doc",
           "authors": ["Jermoshua"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/e/2PACX-1vTCOd7uimBdWVdz4Tc02q2Krl-4prcjeJqVCyRuSJsfZl9jlkyERKwCmRh-zsvNq5m4kTEFkbJU-Tca/pub"
+              "filename": "general-jermoshua-beginner-guide.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/e/2PACX-1vTCOd7uimBdWVdz4Tc02q2Krl-4prcjeJqVCyRuSJsfZl9jlkyERKwCmRh-zsvNq5m4kTEFkbJU-Tca/pub"
             }
           ]
         },
@@ -2793,24 +2800,28 @@
           ]
         },
         {
-          "name": "Special_Delivery's Augment Info Google Doc",
+          "name": "Special_Delivery's Augment Info PDF Guide",
           "slug": "misc-special-deliverys-augment-info-google-doc",
           "authors": ["Special_Delivery"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://tinyurl.com/BH-Augment-Info"
+              "filename": "general-augments-special_delivery.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://tinyurl.com/BH-Augment-Info"
             }
           ]
         },
         {
-          "name": "Special_Delivery's Damage Type List Google Doc",
+          "name": "Special_Delivery's Damage Type List PDF Guide",
           "slug": "misc-special-deliverys-damage-type-list-google-doc",
           "authors": ["Special_Delivery"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1AcuIKP6djYmngj_FhlRGhJsx9Fgm300FooFYW8hNcN8/"
+              "filename": "general-damage-types-special_delivery.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1AcuIKP6djYmngj_FhlRGhJsx9Fgm300FooFYW8hNcN8/"
             }
           ]
         },
@@ -2878,26 +2889,30 @@
           "fams": ["Bobodom", "Mir'alg"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1XC4YnTigR_Zr7OOTbqd8fn6ixdRVM6g1lfsaG8TEF3g/edit?usp=sharing"
+              "filename": "d4-t8-mentle88.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1XC4YnTigR_Zr7OOTbqd8fn6ixdRVM6g1lfsaG8TEF3g/edit?usp=sharing"
             }
           ],
           "inTier": true
         },
         {
-          "name": "PocketApple8104's In-Tier Google Sheet Guides",
+          "name": "PocketApple8104's In-Tier PDF Guides",
           "slug": "t08d4-pocketapple8104s-in-tier-google-sheet-guides",
           "authors": ["PocketApple8104"],
           "builds": ["Night Walker"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1YoNpZ0uuBNbInbxvfkUzgvgzD1VyxX7mokeW3jCvdRc/edit?gid=0#gid=0",
+              "filename": "d4-t8-pocketapple8104-super-chill.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1wbKl8h9Tzj9zgX1AEBY4wIhmC-xjN1OzyfsfBNkepeY/edit#gid=0"
             },
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1YoNpZ0uuBNbInbxvfkUzgvgzD1VyxX7mokeW3jCvdRc/edit?gid=513928969#gid=513928969",
+              "filename": "d4-t8-pocketapple8104-not-chill.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1wbKl8h9Tzj9zgX1AEBY4wIhmC-xjN1OzyfsfBNkepeY/edit#gid=513928969"
             }
           ],
@@ -2929,13 +2944,14 @@
       "description": "Community t09d4 Starweave strategies",
       "guides": [
         {
-          "name": "Lqd's Starweave Google Sheet Guide",
+          "name": "Lqd's Starweave PDF Guide",
           "slug": "t09d4-lqds-starweave-google-sheet-guide",
           "authors": ["Lqd"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/102qib1ZtwI3YJFEUK6AqLLQqXo7szXAFlCwEnmxSKOc/edit?gid=0#gid=0",
+              "filename": "d4-t9-lqd.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1KOmFbfI6nO4r67SLBsG0sS6zmIozoSQqhYuze5rZUM0/edit#gid=0"
             }
           ],
@@ -3000,13 +3016,14 @@
           "inTier": true
         },
         {
-          "name": "PocketApple8104's Starweave Google Sheet Guide",
+          "name": "PocketApple8104's Starweave PDF Guide",
           "slug": "t09d4-pocketapple8104s-starweave-google-sheet-guide",
           "authors": ["PocketApple8104"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1YoNpZ0uuBNbInbxvfkUzgvgzD1VyxX7mokeW3jCvdRc/edit?gid=1384195086#gid=1384195086",
+              "filename": "d4-t9-pocketapple8104.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1wbKl8h9Tzj9zgX1AEBY4wIhmC-xjN1OzyfsfBNkepeY/edit#gid=1384195086"
             }
           ],
@@ -3085,22 +3102,26 @@
           "fams": ["Mir'alg", "Rugullotis Rumicullaris"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1j2uEhS9cWKGmjhOjwiZ1A8xHBt_kUCKDFr_FDPrQmts/edit?tab=t.0"
+              "filename": "d4-t10-bat.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1j2uEhS9cWKGmjhOjwiZ1A8xHBt_kUCKDFr_FDPrQmts/edit?tab=t.0"
             }
           ],
           "inTier": true
         },
         {
-          "name": "Gagf's Polychromatic Blaster Google Sheet Guide",
+          "name": "Gagf's Polychromatic Blaster PDF Guide",
           "slug": "t10d4-gagfs-polychromatic-blaster-google-sheet-guide",
           "authors": ["Gagf"],
           "builds": ["Earthen Might"],
           "fams": ["Croundy", "Drazig"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1jpIghTeSnI-SMM3185gxfSEF7VuZKF4A5V45l2XuixE/edit?gid=894387049#gid=894387049"
+              "filename": "d4-t10-gagf.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/spreadsheets/d/1jpIghTeSnI-SMM3185gxfSEF7VuZKF4A5V45l2XuixE/edit?gid=894387049#gid=894387049"
             }
           ],
           "inTier": true
@@ -3176,8 +3197,10 @@
           "fams": ["Blinka", "Rugullotis Rumicullaris", "xX_DarkOverlord_Xx"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/15ZVCSMOKu62-JO2yqOEEjN66QZpKhrscFP4YyZYfBvM/edit?tab=t.0"
+              "filename": "d4-t11-bat.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/15ZVCSMOKu62-JO2yqOEEjN66QZpKhrscFP4YyZYfBvM/edit?tab=t.0"
             }
           ],
           "inTier": true
@@ -3190,8 +3213,10 @@
           "fams": ["Fati", "Mir'alg", "Teithyus"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1iiI-KXnIpE97Rf6WPWecW30CWZKjlsnzKlaMhgW3xgo/edit?usp=sharing"
+              "filename": "d4-t11-mentle88.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1iiI-KXnIpE97Rf6WPWecW30CWZKjlsnzKlaMhgW3xgo/edit?usp=sharing"
             }
           ],
           "inTier": true
@@ -3224,8 +3249,10 @@
           "fams": ["Mir'alg", "xX_DarkOverlord_Xx"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1Hz8MdA78-u3nOToEM9-3un9SZkCQsKlwwKdCCs_VsWs/edit?usp=sharing"
+              "filename": "d4-t12-bat.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://docs.google.com/document/d/1Hz8MdA78-u3nOToEM9-3un9SZkCQsKlwwKdCCs_VsWs/edit?usp=sharing"
             }
           ],
           "inTier": true
@@ -3251,26 +3278,28 @@
       "description": "Community t14d4 Evolvium strategies",
       "guides": [
         {
-          "name": "Lqd's Evolvium Google Sheet Guide",
+          "name": "Lqd's Evolvium PDF Guide",
           "slug": "t14d4-lqds-evolvium-google-sheet-guide",
           "authors": ["Lqd"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/102qib1ZtwI3YJFEUK6AqLLQqXo7szXAFlCwEnmxSKOc/edit?gid=323752265#gid=323752265",
+              "filename": "d4-t14-lqd.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1KOmFbfI6nO4r67SLBsG0sS6zmIozoSQqhYuze5rZUM0/edit#gid=323752265"
             }
           ],
           "inTier": true
         },
         {
-          "name": "PocketApple8104's Evolvium Google Sheet Guide",
+          "name": "PocketApple8104's Evolvium PDF Guide",
           "slug": "t14d4-pocketapple8104s-evolvium-google-sheet-guide",
           "authors": ["PocketApple8104"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/spreadsheets/d/1YoNpZ0uuBNbInbxvfkUzgvgzD1VyxX7mokeW3jCvdRc/edit?gid=1528104620#gid=1528104620",
+              "filename": "d4-t14-pocketapple8104.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/spreadsheets/d/1wbKl8h9Tzj9zgX1AEBY4wIhmC-xjN1OzyfsfBNkepeY/edit#gid=1528104620"
             }
           ],
@@ -5223,8 +5252,9 @@
           "authors": ["Mentle88"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://docs.google.com/document/d/1czF-6XpwhgcXQazUe1StKJJNmVpEHECO-dKl2m8hPs0/edit?tab=t.0",
+              "filename": "nft-mentle88.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
               "original-link": "https://docs.google.com/document/d/19XwRGuJZxMngUYqPBYHlLQQmGTpZun0Y7OMOHFR0t3s/"
             }
           ]
@@ -5396,13 +5426,15 @@
           ]
         },
         {
-          "name": "Special_Delivery's Project Goodall Google Doc",
+          "name": "Special_Delivery's Project Goodall PDF Guide",
           "slug": "world-boss-special-deliverys-project-goodall-google-doc",
           "authors": ["Special_Delivery"],
           "attachments": [
             {
-              "attachmenttype": "link",
-              "link": "https://tinyurl.com/Project-Goodall-WB-Strategy"
+              "filename": "wb-project-goodall-special_delivery.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf",
+              "original-link": "https://tinyurl.com/Project-Goodall-WB-Strategy"
             }
           ],
           "builds": ["Skyent", "Ancient Tank", "Self-Hit DPS"]
