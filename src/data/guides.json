@@ -49,6 +49,9 @@
             },
             {
               "id": "t20d2"
+            },
+            {
+              "id": "t20d3"
             }
           ]
         },
@@ -4776,7 +4779,7 @@
           "fams": ["Kzulum", "Patcharrior"],
           "attachments": [
             {
-              "filename": "adv-dungeons-z19d1-z19d2-aomine.pdf",
+              "filename": "adv-dungeons-z19-aomine.pdf",
               "attachmenttype": "pdf",
               "contenttype": "application/pdf"
             }
@@ -4797,7 +4800,28 @@
           "fams": ["Kzulum", "Patcharrior"],
           "attachments": [
             {
-              "filename": "adv-dungeons-z19d1-z19d2-aomine.pdf",
+              "filename": "adv-dungeons-z19-aomine.pdf",
+              "attachmenttype": "pdf",
+              "contenttype": "application/pdf"
+            }
+          ],
+          "inTier": false
+        }
+      ]
+    },
+    "t20d3": {
+      "webname": "T20D3 / Z19D3 (Davidator)",
+      "description": "Community t20d3 Davidator strategies",
+      "guides": [
+        {
+          "name": "AOMINE's Davidator PDF Guide",
+          "slug": "t20d2-aomines-davidator-pdf-guide",
+          "authors": ["AOMINE"],
+          "builds": ["Ancient Speed Bait"],
+          "fams": ["Lerky", "Patcharrior"],
+          "attachments": [
+            {
+              "filename": "adv-dungeons-z19-aomine.pdf",
               "attachmenttype": "pdf",
               "contenttype": "application/pdf"
             }
