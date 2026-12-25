@@ -1463,6 +1463,24 @@
           ]
         },
         {
+          "name": "Melv'snarl",
+          "slug": "event-familiars-melvsnarl",
+          "inFestiviflux": false,
+          "roles": ["Support"],
+          "revealed_by": "WRLD_EATR",
+          "attachments": [
+            {
+              "filename": "fusion-event-melvsnarl.jpg",
+              "attachmenttype": "image",
+              "contenttype": "image/jpg"
+            },
+            {
+              "attachmenttype": "link",
+              "link": "https://www.youtube.com/watch?v=8SLBKFgJxVU"
+            }
+          ]
+        },
+        {
           "name": "Mewbbo",
           "slug": "event-familiars-mewbbo",
           "inFestiviflux": true,
